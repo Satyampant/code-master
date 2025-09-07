@@ -1,6 +1,6 @@
-# 🛠️ Coder Buddy
+# 🛠️ Code Master
 
-**Coder Buddy** is an AI-powered coding assistant built with [LangGraph](https://github.com/langchain-ai/langgraph).  
+**Code Master** is an AI-powered coding assistant built with [LangGraph].  
 It works like a multi-agent development team that can take a natural language request and transform it into a complete, working project — file by file — using real developer workflows.
 
 ---
@@ -12,15 +12,15 @@ It works like a multi-agent development team that can take a natural language re
 - **Coder Agent** – Implements each task, writes directly into files, and uses available tools like a real developer.
 
 <div style="text-align: center;">
-    <img src="resources/coder_buddy_diagram.png" alt="Coder Agent Architecture" width="90%"/>
+    <img src="resources/code_master_diagram.png" alt="Coder Agent Architecture" width="90%"/>
 </div>
 
 ---
 
 ## 🚀 Getting Started
 ### Prerequisites
-- Make sure you have uv installed, follow the instructions [here](https://docs.astral.sh/uv/getting-started/installation/) to install it.
-- Ensure that you have created a groq account and have your API key ready. Create an API key [here](https://console.groq.com/keys).
+- Make sure you have uv installed.
+- Ensure that you have created a groq account and have your API key ready.
 
 ### ⚙️ **Instsllstion and Startup**
 - Create a virtual environment using: `uv venv` and activate it using `source .venv/bin/activate`
@@ -38,4 +38,3 @@ Now that we are done with all the set-up & installation steps we can start the a
 - Create a simple blog API in FastAPI with a SQLite database.
 
 ---
-Copyright©️ Codebasics Inc. All rights reserved.
